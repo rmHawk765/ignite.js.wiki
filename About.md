@@ -19,4 +19,4 @@ export default new SlashCommandComponent(
 );
 ```
 
-Easy, right? Ignite doesn't do anything here because it doesn't need to.
+Easy, right? Ignite doesn't do anything fancy here because it doesn't need to.

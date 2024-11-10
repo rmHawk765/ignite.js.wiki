@@ -19,4 +19,4 @@ export default new SlashCommandComponent(
 );
 ```
 
-Easy, right? Ignite doesn't do anything fancy here because it doesn't need to.
+Easy, right? Ignite doesn't do anything fancy here because it doesn't need to. Instead of faffing around with custom builders and arguments, it simply builds on what discord.js already provides.
